@@ -1,0 +1,8 @@
+{
+  "name": "TaskMaster",
+  "description": "An AI productivity coach that prioritizes tasks, structures time schedules, suggests actionable steps, and solves blockers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
